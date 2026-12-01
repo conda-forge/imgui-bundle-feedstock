@@ -17,7 +17,3 @@ workflow_settings:
   pagefile_size:
   - os: win
     value: 16
-  vm_image:
-  - os: osx
-    provider: azure
-    value: macos-14
