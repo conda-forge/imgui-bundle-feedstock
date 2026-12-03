@@ -1,4 +1,4 @@
-{% set version = "1.93.100" %}
+{% set version = "1.93.101" %}
 
 package:
   name: imgui-bundle
@@ -6,13 +6,13 @@ package:
 
 source:
   url: https://github.com/pthom/imgui_bundle/releases/download/v{{ version }}/srcs-full-v{{ version }}.tar.gz
-  sha256: 41eb4c9f891b95869527bb56088896454bfbc02e5199fdedb295d8dbbb610b88
+  sha256: 1e7b763767e6399852ad3f208326c26dccca9fc2d8c5713d4386c1124d94b2e5
   patches:
     - 0001-Use-system-libraries-for-plutovg-and-freetype.patch
     - 0002-Find-glfw-correctly-for-conda-forge.patch
 
 build:
-  number: 1
+  number: 0
   entry_points:
     - demo_imgui_bundle = imgui_bundle.demos_python.demo_imgui_bundle:main
     - imgui_bundle_demo = imgui_bundle.demos_python.demo_imgui_bundle:main
